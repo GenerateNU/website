@@ -7,13 +7,14 @@ import './style.css';
 
 type ApplyTodayPopupProps = {
   url: string;
+  infoSessionUrl: string;
   onClose?: () => void;
 };
 
 /**
  * Member Info Session popup.
  */
-function ApplyTodayPopup({ url, onClose }: ApplyTodayPopupProps) {
+function ApplyTodayPopup({ url, infoSessionUrl, onClose }: ApplyTodayPopupProps) {
   return (
     <PopupAd onClose={onClose} className="mis-popup">
       <div className="mis-card">
@@ -35,13 +36,19 @@ function ApplyTodayPopup({ url, onClose }: ApplyTodayPopupProps) {
           specialists, artists, internal systems developers, game designers, and more.
         </p>
 
-        <p className="mis-body">Applications open now. Come lead, build, and leave your mark.</p>
+        <p className="mis-body">
+          Not sure where you fit? Join us at our Member Info Session to meet the team and ask questions.
+        </p>
 
-        <a className="mis-cta" href={url}>
-          <span className="mis-cta-text">Apply Today!</span>
+        <a className="mis-cta" href={infoSessionUrl} target="_blank" rel="noopener noreferrer">
+          <span className="mis-cta-text">Member Info Session</span>
           <span className="mis-cta-arrow" aria-hidden="true">
             &rarr;
           </span>
+        </a>
+
+        <a className="mis-subtle-link" href={url}>
+          See applications
         </a>
       </div>
     </PopupAd>

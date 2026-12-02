@@ -39,7 +39,7 @@ export default function LandingPageV3() {
           aria-hidden="false"
         ></iframe>
       </Dialog>
-      <ApplyTodayPopup url="./apply" />
+      <ApplyTodayPopup url="./apply" infoSessionUrl="https://luma.com/tvfp9glo" />
       {isOpen && <div id="background" />}
       <Navigation scrollToWhatIsGenerate={() => whatIsGenerateRef.current?.scrollIntoView({ behavior: 'smooth' })} />
       <WhatIsGenerate ref={whatIsGenerateRef} />
