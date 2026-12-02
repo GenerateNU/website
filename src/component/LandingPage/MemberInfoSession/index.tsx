@@ -27,13 +27,13 @@ function ApplyTodayPopup({ url, infoSessionUrl, onClose }: ApplyTodayPopupProps)
         </h2>
 
         <p className="mis-body">
-          Whether you're into hardware engineering, UX Design, marketing, game design, finance, data science, or art
+          Whether you're into hardware engineering, UX design, marketing, game design, finance, data science, or art
           there's a space for <strong>YOU</strong> in Generate.
         </p>
 
         <p className="mis-body">
           Yes, we hire plenty of hardware, software, and data engineers. But we build alongside marketers, operations
-          specialists, artists, internal systems developers, game designers, and more.
+          specialists, artists, internal systems developers, game developers, and more.
         </p>
 
         <p className="mis-body">
