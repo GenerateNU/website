@@ -120,8 +120,7 @@
 
 /* Footer's global a:hover adds a white text stroke. */
 .mis-cta:hover,
-.mis-cta:hover span,
-.mis-subtle-link:hover {
+.mis-cta:hover span {
   -webkit-text-stroke: 0;
 }
 
@@ -133,24 +132,6 @@
 .mis-cta:hover .mis-cta-arrow {
   transform: translate(-50%, -50%);
   opacity: 1;
-}
-
-.mis-subtle-link {
-  display: inline-block;
-  margin-top: 1.25rem;
-  font-family: 'Space Mono 700', 'Space Mono', monospace;
-  font-weight: 700;
-  font-size: 1rem;
-  color: white;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.25em;
-  transition: opacity 0.2s ease-in-out;
-}
-
-.mis-subtle-link:hover {
-  color: white;
-  opacity: 0.7;
 }
 
 @media (max-width: 480px) {
